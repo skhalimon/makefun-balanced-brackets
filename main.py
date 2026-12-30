@@ -3,6 +3,7 @@
 # Only the six bracket characters count; every other byte is ignored.
 # A line is balanced when each opener is closed by its matching kind
 # later on the same line, in reverse order of opening.
+# Deep nests stay iterative: the stack is a plain list, no recursion.
 import os
 import re
 import sys
